@@ -12,7 +12,7 @@ The original script is licensed under the Mozilla Public License 2.0, so this po
 - Adapted it to NinjaTrader's bar-by-bar execution model and plotting.
 - Added sound alerts for entry and exit signals.
 
-  ## Installation
+## Installation
 1. In NinjaTrader 8, go to Tools → Import → NinjaScript Add-On, or copy the `.cs` file into `Documents/NinjaTrader 8/bin/Custom/Indicators/`.
 2. Compile in the NinjaScript Editor (F5).
-3. Add "[Indicator name]" to a chart.
+3. Add "LorentzianClassification" to a chart.
