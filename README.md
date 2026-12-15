@@ -1,5 +1,18 @@
-# LorentzianClassification
-This is a Ninjascript port of jdehorty's Machine Learning: Lorentzian Classification
+A NinjaScript (C#) port of jdehorty's open-source TradingView indicator
+[Machine Learning: Lorentzian Classification]([link to original script]).
 
-Original Source:
-https://www.tradingview.com/script/WhBzgfDu-Machine-Learning-Lorentzian-Classification/
+Original algorithm and Pine Script by **jdehorty**. NinjaScript port by **Zoheib Deen**, 2026.
+
+## License
+The original script is licensed under the Mozilla Public License 2.0, so this port is released under MPL 2.0 as well. See `LICENSE`. The original copyright notice is kept in the source file header.
+
+
+## What I did
+- Translated the indicator from Pine Script to NinjaScript, including the feature engine, the Lorentzian-distance nearest-neighbor classifier, the kernel regression filter, and the entry and exit logic.
+- Adapted it to NinjaTrader's bar-by-bar execution model and plotting.
+- Added sound alerts for entry and exit signals.
+
+  ## Installation
+1. In NinjaTrader 8, go to Tools → Import → NinjaScript Add-On, or copy the `.cs` file into `Documents/NinjaTrader 8/bin/Custom/Indicators/`.
+2. Compile in the NinjaScript Editor (F5).
+3. Add "[Indicator name]" to a chart.
