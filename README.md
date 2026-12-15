@@ -1,5 +1,5 @@
 A NinjaScript (C#) port of jdehorty's open-source TradingView indicator
-[Machine Learning: Lorentzian Classification]([link to original script]).
+[Machine Learning: Lorentzian Classification](https://www.tradingview.com/script/WhBzgfDu-Machine-Learning-Lorentzian-Classification/).
 
 Original algorithm and Pine Script by **jdehorty**. NinjaScript port by **Zoheib Deen**, 2026.
 
