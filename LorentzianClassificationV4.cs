@@ -13,7 +13,10 @@ using NinjaTrader.NinjaScript;
 using NinjaTrader.NinjaScript.DrawingTools;
 #endregion
 
-//jdehorty MPL-2.0
+// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+// If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// © jdehorty, original Pine Script: Machine Learning: Lorentzian Classification
+// Ported to NinjaScript (C#) by Zoheib Deen, 2026
 
 public enum LcPriceSource { Close, Open, High, Low, HL2, HLC3, OHLC4, HLCC4 }
 public enum LcFeatureType { RSI, WT, CCI, ADX }
